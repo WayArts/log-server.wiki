@@ -1,0 +1,1 @@
+To view and update architecture open this [file](https://github.com/WayArts/log-server/blob/main/Specification/Architecture.drawio) using [Draw.io](https://www.draw.io/)
